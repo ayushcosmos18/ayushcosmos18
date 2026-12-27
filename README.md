@@ -1,4 +1,4 @@
-![Block-style arena with two fighters and a recording camera](assets/arena.svg)
+![Block-style arena with two fighters and a recording camera](/arena.svg)
 
 I build **working products**: internal business tools, production-management apps and Minecraft mods. I'm now going deeper into backend systems (Go) and machine learning.
 
